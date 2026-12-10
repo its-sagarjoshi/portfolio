@@ -70,6 +70,7 @@ const PORTFOLIO = {
       repo: "https://github.com/its-sagarjoshi/Handwritten-math-derivative-solver.git",
       demo: "https://math-derivative-solver-v1.onrender.com"
     },
+    /*
     {
       title: "Systems project in C/C++",                    // EDIT
       desc: "A low-level project, like a mini shell or memory allocator, built to understand how the OS works.",
@@ -84,6 +85,7 @@ const PORTFOLIO = {
       repo: "https://github.com/your-username/project-three",
       demo: ""
     }
+      */
     // To add another project, copy a block above, add a comma after the previous }, and paste here.
   ],
 

@@ -92,6 +92,7 @@ const PORTFOLIO = {
   /* ---------- JOURNEY / TIMELINE (newest first) ----------
      Use it for education, internships, courses, achievements.  */
   timeline: [
+     { when: "2026",  title: "Learning DevOps", place: "leapfrog technology", text: "Building projects on GitHub and growing my skills every day ." },
     { when: "2026",  title: "Learning DevOps & data science", place: "Self-study and projects", text: "Building projects on GitHub and growing my skills every day." },
     { when: "2023", title: "B.E. Computer Engineering",     place: "kantipur engineering college,ioe",       text: "Studying core computer engineering: algorithms, operating systems, networks." },  // EDIT year/college
     { when: "2023", title: "Wrote my first program",         place: "kantipur engineering college",    text: "Fell in love with C and the Linux command line." }

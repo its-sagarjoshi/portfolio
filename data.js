@@ -26,7 +26,7 @@ const PORTFOLIO = {
   /* ---------- SOCIAL LINKS (shown under the buttons) ---------- */
   socials: [
     { label: "GitHub",   url: "https://github.com/its-sagarjoshi" },          // EDIT
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/your-username" }, // EDIT
+    //{ label: "LinkedIn", url: "https://www.linkedin.com/in/your-username" }, // EDIT
     { label: "Email",    url: "mailto:its.sagarjoshi@gmail.com" }              // EDIT
   ],
 

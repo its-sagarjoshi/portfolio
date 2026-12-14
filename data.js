@@ -26,7 +26,7 @@ const PORTFOLIO = {
   /* ---------- SOCIAL LINKS (shown under the buttons) ---------- */
   socials: [
     { label: "GitHub",   url: "https://github.com/its-sagarjoshi" },          // EDIT
-    //{ label: "LinkedIn", url: "https://www.linkedin.com/in/your-username" }, // EDIT
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/sagar-joshi-a96369456?utm_source=share_via&utm_content=profile&utm_medium=member_android" }, // EDIT
     { label: "Email",    url: "mailto:its.sagarjoshi@gmail.com" }              // EDIT
   ],
 
@@ -64,20 +64,21 @@ const PORTFOLIO = {
      repo = GitHub link, demo = live link (use "" if there is none).  */
   projects: [
     {
-      title: "DerivativeSolver-CNN and DevOps practice",                       // EDIT
-      desc: "Cleaned and explored a real dataset with Python, then turned the findings into clear charts.",
-      tags: ["Python", "Pandas", "Matplotlib", "CNN", "Docker", "jenkins"],
+      title: "DerivativeSolver-CNN and DevOps practice",
+      desc: "Convolutional neural network (CNN) app that recognizes handwritten math expressions and solves their derivatives, paired with Docker, Jenkins, and cloud deployment workflows.",
+      tags: ["CNN", "Deep Learning", "Handwritten Math", "Python", "Docker", "Jenkins", "DevOps"],
       repo: "https://github.com/its-sagarjoshi/Handwritten-math-derivative-solver.git",
-      demo: "https://math-derivative-solver-v1.onrender.com"
+      demo: "https://math-derivative-solver-v1.onrender.com",
     },
-    /*
+    
     {
-      title: "Systems project in C/C++",                    // EDIT
-      desc: "A low-level project, like a mini shell or memory allocator, built to understand how the OS works.",
-      tags: ["C", "C++", "Linux"],
-      repo: "https://github.com/your-username/project-two",
+      title: "XAI:Network Intrusion Detection System + DevOps practice",                    // EDIT
+      desc: "Machine learning network intrusion detection system with explainable AI (XAI) for transparent threat classification, paired with hands-on DevOps practices for reproducible workflows and deployment.",
+      tags: ["Machine Learning", "XAI", "NIDS", "Cybersecurity", "XGBoost", "DevOps"],
+      repo: "https://github.com/its-sagarjoshi/XAI-NIDS-EXPLAINABLE-ARTIFICIAL-INTELLIGENCE-BASED-NETWORK-INTRUSION-DETECTION-SYSTEM.git",
       demo: ""
     },
+    /*
     {
       title: "DevOps pipeline",                             // EDIT
       desc: "A containerised app with automated tests and deployment that runs on every push to GitHub.",

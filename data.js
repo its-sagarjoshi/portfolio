@@ -76,7 +76,7 @@ const PORTFOLIO = {
       desc: "Machine learning network intrusion detection system with explainable AI (XAI) for transparent threat classification, paired with hands-on DevOps practices for reproducible workflows and deployment.",
       tags: ["Machine Learning", "XAI", "NIDS", "Cybersecurity", "XGBoost", "DevOps"],
       repo: "https://github.com/its-sagarjoshi/XAI-NIDS-EXPLAINABLE-ARTIFICIAL-INTELLIGENCE-BASED-NETWORK-INTRUSION-DETECTION-SYSTEM.git",
-      demo: ""
+      demo: "https://nids-zg5j.onrender.com/"
     },
     /*
     {
